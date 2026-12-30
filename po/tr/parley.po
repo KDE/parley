@@ -19,7 +19,7 @@ msgstr ""
 "Project-Id-Version: parley\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2026-10-26 00:45+0000\n"
-"PO-Revision-Date: 2026-11-23 18:16+0300\n"
+"PO-Revision-Date: 2026-12-29 20:07+0300\n"
 "Last-Translator: Emir SARI <emir_sari@icloud.com>\n"
 "Language-Team: Turkish <kde-l10n-tr@kde.org>\n"
 "Language: tr\n"
@@ -27,7 +27,7 @@ msgstr ""
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
-"X-Generator: Lokalize 26.08.2\n"
+"X-Generator: Lokalize 26.12.0\n"
 
 #, kde-format
 msgctxt "NAME OF TRANSLATORS"
@@ -65,7 +65,7 @@ msgstr ""
 #: src/collection/entryfilterdialog.ui:14
 #, kde-format
 msgid "Start Practice"
-msgstr "Çalışmayı Başlat"
+msgstr "Alıştırmayı Başlat"
 
 #. i18n: ectx: property (text), widget (QLabel, headerLabel)
 #: src/collection/entryfilterdialog.ui:20
@@ -113,13 +113,13 @@ msgstr "Yanlış Yanıtlama Sayısını Yok Say"
 #: src/collection/entryfilterdialog.ui:116
 #, kde-format
 msgid "Ignore Times Practiced"
-msgstr "Çalışma Sayısını Yok Say"
+msgstr "Alıştırma Sayısını Yok Say"
 
 #. i18n: ectx: property (text), widget (QCheckBox, minMaxGradeCheckBox)
 #: src/collection/entryfilterdialog.ui:136
 #, kde-format
 msgid "Ignore Minimum/Maximum Grade"
-msgstr "En Yüksek/En Düşük Dereceyi Yok Say"
+msgstr "En Düşük/En Yüksek Düzeyi Yok Say"
 
 #. i18n: ectx: property (text), widget (QLabel, numberAffectedWordsLabel)
 #: src/collection/entryfilterdialog.ui:156
@@ -137,7 +137,7 @@ msgstr "Toplam girdi sayısı:"
 #: src/collection/entryfilterdialog.ui:192
 #, kde-format
 msgid "Resulting number of words to practice:"
-msgstr "Alıştırma yapılan son sözcük sayısı:"
+msgstr "Alıştırma yapılacak sözcük sayısı:"
 
 #: src/collection/lessonmodel.cpp:47
 #, kde-format
@@ -207,7 +207,7 @@ msgstr "Karşıt Anlamlı (%1)"
 #: src/collection/vocabularymodel.cpp:287
 #, kde-format
 msgid "Antonym"
-msgstr "Karşıt anlamlı"
+msgstr "Karşıt Anlamlı"
 
 #: src/collection/vocabularymodel.cpp:289
 #, kde-format
@@ -222,22 +222,22 @@ msgstr "Örnek"
 #: src/collection/vocabularymodel.cpp:291
 #, kde-format
 msgid "Comment (%1)"
-msgstr "Açıklama (%1)"
+msgstr "Yorum (%1)"
 
 #: src/collection/vocabularymodel.cpp:291
 #, kde-format
 msgid "Comment"
-msgstr "Açıklama"
+msgstr "Yorum"
 
 #: src/collection/vocabularymodel.cpp:293
 #, kde-format
 msgid "Paraphrase (%1)"
-msgstr "Açıklama (%1)"
+msgstr "Açımlama (%1)"
 
 #: src/collection/vocabularymodel.cpp:293
 #, kde-format
 msgid "Paraphrase"
-msgstr "Açıklama"
+msgstr "Açımlama"
 
 #: src/collection/vocabularymodel.cpp:312
 #, kde-format
@@ -274,18 +274,18 @@ msgstr "Tamamen öğrenildi"
 #: src/dashboard/buttondelegate.cpp:32
 #, kde-format
 msgid "Open this vocabulary collection in the editor"
-msgstr "Bu söz dağarcığı koleksiyonu düzenleyicide aç"
+msgstr "Bu söz dağarcığı koleksiyonunu düzenleyicide aç"
 
 #: src/dashboard/collectionwidget.cpp:96
 #, kde-format
 msgid "Practice Anyway"
-msgstr "Yine de Pratik Yap"
+msgstr "Yine de Alıştırma Yap"
 
 #: src/dashboard/collectionwidget.cpp:98 src/editor/editor.cpp:375
 #: src/editor/editor.cpp:376
 #, kde-format
 msgid "Practice"
-msgstr "Çalışma"
+msgstr "Alıştırma"
 
 #. i18n: ectx: property (text), widget (QLabel, recentLabel)
 #: src/dashboard/dashboard.cpp:225 src/dashboard/dashboard.ui:38
@@ -308,7 +308,7 @@ msgstr "Kaldır"
 #: src/dashboard/dashboard.cpp:278
 #, kde-format
 msgid "Are you sure you want to remove this collection?"
-msgstr "Bunu koleksiyondan silmek istediğinizden emin misiniz?"
+msgstr "Bu koleksiyonu kaldırmak istediğinizden emin misiniz?"
 
 #. i18n: ectx: property (windowTitle), widget (QWidget, Dashboard)
 #: src/dashboard/dashboard.ui:14 src/main.cpp:25
@@ -397,7 +397,7 @@ msgstr "Belirteçlerin sözcük türü belirlenemedi"
 #, kde-format
 msgid "The comparative is used to compare nouns or verbs (faster)"
 msgstr ""
-"Adlar veya eylemlerin karşılaştırılması için karşılaştırma işlevi kullanılır "
+"Karşılaştırma derecesi, adları veya eylemleri karşılaştırmak için kullanılır "
 "(daha hızlı)"
 
 #. i18n: ectx: property (text), widget (QLabel, absoluteLabel)
@@ -416,7 +416,7 @@ msgstr "Karşılaştırmalı:"
 #: src/editor/comparisonwidget.ui:88
 #, kde-format
 msgid "The superlative (fastest)"
-msgstr "En üstün (en hızlı)"
+msgstr "En üstünlük derecesi (en hızlı)"
 
 #. i18n: ectx: property (text), widget (QLabel, superlativeLabel)
 #: src/editor/comparisonwidget.ui:91
@@ -481,7 +481,7 @@ msgstr "İkinci"
 #: src/editor/conjugationwidget.ui:241
 #, kde-format
 msgid "Third Male"
-msgstr "Üçüncü Erkek"
+msgstr "Üçüncü Eril"
 
 #. i18n: ectx: property (text), widget (QLabel, singularThirdFemalePersonLabel)
 #. i18n: ectx: property (text), widget (QLabel, dualThirdFemalePersonLabel)
@@ -490,7 +490,7 @@ msgstr "Üçüncü Erkek"
 #: src/editor/conjugationwidget.ui:260
 #, kde-format
 msgid "Third Female"
-msgstr "Üçüncü Dişi"
+msgstr "Üçüncü Dişil"
 
 #. i18n: ectx: property (text), widget (QLabel, singularThirdNeutralPersonLabel)
 #. i18n: ectx: property (text), widget (QLabel, dualThirdNeutralPersonLabel)
@@ -505,7 +505,7 @@ msgstr "Üçüncü Nötr"
 #: src/editor/conjugationwidget.ui:317
 #, kde-format
 msgid "Ne&xt"
-msgstr "Bİr &Sonraki"
+msgstr "&Sonraki"
 
 #. i18n: ectx: property (text), widget (QLabel, tenselabel)
 #: src/editor/conjugationwidget.ui:330
@@ -532,7 +532,7 @@ msgstr "Tekil"
 #: src/settings/languagepropertiespage.ui:493
 #, kde-format
 msgid "Dual"
-msgstr "İkili"
+msgstr "İkil"
 
 #. i18n: ectx: property (text), widget (QLabel, male_label_4)
 #. i18n: ectx: property (text), widget (QLabel, TextLabel4_3)
@@ -551,14 +551,14 @@ msgstr "Çoğul"
 #: src/editor/inflectionwidget.cpp:114 src/parleydocument.cpp:474
 #, kde-format
 msgid "Masculine"
-msgstr "Erkek"
+msgstr "Eril"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: src/editor/declensionwidget.cpp:154 src/editor/declensionwidget.ui:271
 #: src/editor/inflectionwidget.cpp:116 src/parleydocument.cpp:477
 #, kde-format
 msgid "Feminine"
-msgstr "Dişi"
+msgstr "Dişil"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: src/editor/declensionwidget.cpp:155 src/editor/declensionwidget.ui:357
@@ -672,7 +672,7 @@ msgstr "Karşılaştırma Biçimleri"
 #: src/practice/configure/specificpracticeoptions.ui:17
 #, kde-format
 msgid "Multiple Choice"
-msgstr "Çoktan seçmeli"
+msgstr "Çoktan Seçmeli"
 
 #. i18n: ectx: property (text), widget (QLabel, synonymLabel)
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox)
@@ -685,12 +685,12 @@ msgstr "Eşanlamlılar"
 #: src/editor/editor.cpp:238
 #, kde-format
 msgid "Antonyms"
-msgstr "Zıt Anlamlılar"
+msgstr "Karşıt Anlamlılar"
 
 #: src/editor/editor.cpp:252
 #, kde-format
 msgid "False Friends"
-msgstr "Yanlış Arkadaşlar"
+msgstr "Yalancı Eş Değerler"
 
 #: src/editor/editor.cpp:267
 #, kde-format
@@ -769,7 +769,7 @@ msgstr "&Birim"
 #: src/statistics/statisticsui.rc:12
 #, kde-format
 msgid "&Practice"
-msgstr "&Çalışma"
+msgstr "Alış&tırma"
 
 #. i18n: ectx: ToolBar (editorToolBar)
 #: src/editor/editorui.rc:72 src/parleyui.rc:24
@@ -793,13 +793,13 @@ msgstr "&Güven düzeyi:"
 #: src/editor/FromToEntryPageForm.ui:95
 #, kde-format
 msgid "&False friend:"
-msgstr "&Yanlış arkadaş:"
+msgstr "&Yalancı eş değer:"
 
 #. i18n: ectx: property (title), widget (QGroupBox, GroupBox3)
 #: src/editor/FromToEntryPageForm.ui:110
 #, kde-format
 msgid "Practice &Counts"
-msgstr "Çalışılma &Sayısı"
+msgstr "Alıştırma &Sayısı"
 
 #. i18n: ectx: property (text), widget (QLabel, bcount_label)
 #: src/editor/FromToEntryPageForm.ui:142
@@ -817,7 +817,7 @@ msgstr "Topl&am:"
 #: src/editor/FromToEntryPageForm.ui:171
 #, kde-format
 msgid "&Last Practiced"
-msgstr "&Son Çalışılan"
+msgstr "&Son Alıştırma"
 
 #. i18n: ectx: property (text), widget (QPushButton, never)
 #: src/editor/FromToEntryPageForm.ui:183
@@ -835,7 +835,7 @@ msgstr "B&ugün"
 #: src/editor/FromToEntryPageForm.ui:206
 #, kde-format
 msgid "The date this expression was last practiced"
-msgstr "Bu dersin son çalışıldığı gün"
+msgstr "Bu ifadeyle son alıştırma yapılan tarih"
 
 #. i18n: ectx: property (specialValueText), widget (QDateEdit, queryDateEdit)
 #: src/editor/FromToEntryPageForm.ui:209
@@ -1060,7 +1060,7 @@ msgstr "Örnek:"
 #: src/editor/summarywordwidget.ui:87
 #, kde-format
 msgid "Paraphrase:"
-msgstr "Açıklama:"
+msgstr "Açımlama:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: src/editor/summarywordwidget.ui:103
@@ -1086,22 +1086,22 @@ msgstr "%1 ile %2 eşanlamlı"
 #: src/editor/synonymwidget.cpp:72
 #, kde-format
 msgid "%1 and %2 are not Antonyms"
-msgstr "%1 ile %2 eşanlamlı değil"
+msgstr "%1 ile %2 karşıt anlamlı değil"
 
 #: src/editor/synonymwidget.cpp:74
 #, kde-format
 msgid "%1 and %2 are Antonyms"
-msgstr "%1 ile %2 eşanlamlı"
+msgstr "%1 ile %2 karşıt anlamlı"
 
 #: src/editor/synonymwidget.cpp:79
 #, kde-format
 msgid "%1 and %2 are not False Friends"
-msgstr "%1 ve %2 Yanlış Arkadaş Değil"
+msgstr "%1 ile %2 Yalancı Eş Değer Değil"
 
 #: src/editor/synonymwidget.cpp:81
 #, kde-format
 msgid "%1 and %2 are False Friends"
-msgstr "%1 ve %2 Yanlış Arkadaşlar"
+msgstr "%1 ile %2 Yalancı Eş Değer"
 
 #: src/editor/synonymwidget.cpp:90
 #, kde-format
@@ -1113,7 +1113,7 @@ msgstr "%1 ile eşanlamlı:"
 #, kde-format
 msgctxt "Title for a list of antonyms (opposites) for a word"
 msgid "Antonyms of %1:"
-msgstr "%1 ile zıt anlamlı:"
+msgstr "%1 ile karşıt anlamlı:"
 
 #: src/editor/synonymwidget.cpp:97
 #, kde-format
@@ -1121,7 +1121,7 @@ msgctxt ""
 "Title for a list of false friend (things that sound similar but have "
 "different meanings) for a word"
 msgid "False Friends of %1:"
-msgstr "%1 ögesinin yanlış arkadaşları:"
+msgstr "%1 ile yalancı eş değer:"
 
 #: src/editor/vocabularycolumnsdialog.cpp:43
 #, kde-format
@@ -1284,22 +1284,22 @@ msgstr "Bu sözcük türü klasörü ad içerir."
 #: src/editor/wordtypeview.cpp:72
 #, kde-format
 msgid "Masculine Noun"
-msgstr "Erkek Ad"
+msgstr "Eril Ad"
 
 #: src/editor/wordtypeview.cpp:74
 #, kde-format
 msgid "This word type folder contains masculine nouns."
-msgstr "Bu sözcük türü klasörü erkek ad içerir."
+msgstr "Bu sözcük türü klasörü eril adlar içerir."
 
 #: src/editor/wordtypeview.cpp:80
 #, kde-format
 msgid "Feminine Noun"
-msgstr "Dişi Ad"
+msgstr "Dişil Ad"
 
 #: src/editor/wordtypeview.cpp:82
 #, kde-format
 msgid "This word type folder contains feminine nouns."
-msgstr "Bu sözcük türü klasörü dişi ad içerir."
+msgstr "Bu sözcük türü klasörü dişil adlar içerir."
 
 #: src/editor/wordtypeview.cpp:88
 #, kde-format
@@ -1747,7 +1747,7 @@ msgstr "Söz Dağarcığı Koleksiyonu Aç"
 #: src/parleydocument.cpp:161
 #, kde-format
 msgid "Open in practice &mode"
-msgstr "Çalışma &kipi ile aç"
+msgstr "Alıştırma &kipinde aç"
 
 #: src/parleydocument.cpp:203
 #, kde-format
@@ -1767,12 +1767,12 @@ msgstr ""
 #: src/parleydocument.cpp:205
 #, kde-format
 msgid "Take Over Lock"
-msgstr "Kilidi Kaldır"
+msgstr "Kilidi Devral"
 
 #: src/parleydocument.cpp:236
 #, kde-format
 msgid "Opening collection \"%1\" resulted in an error: %2"
-msgstr "“%1” koleksiyonunu kaldırmak bir hataya neden oldu: %2"
+msgstr "“%1” koleksiyonu açılırken bir hata oluştu: %2"
 
 #: src/parleydocument.cpp:237
 #, kde-format
@@ -1885,7 +1885,7 @@ msgid ""
 "You cannot start to practice when the known language is the same as the "
 "language to learn."
 msgstr ""
-"Bildiğiniz dil ile öğrenmek istediğiniz dil aynı olduğunda çalışmaya "
+"Bildiğiniz dil ile öğrenmek istediğiniz dil aynı olduğunda alıştırmaya "
 "başlayamazsınız."
 
 #: src/parleymainwindow.cpp:174
@@ -1919,7 +1919,7 @@ msgstr "Alıştırma Araç Çubuğu"
 #: src/parleyui.rc:33 src/statistics/statisticsui.rc:19
 #, kde-format
 msgid "Statistics Toolbar"
-msgstr "İstaatistik Araç Çubuğu"
+msgstr "İstatistik Araç Çubuğu"
 
 #. i18n: ectx: ToolBar (practiceSummaryToolBar)
 #: src/parleyui.rc:40 src/practice/practicesummaryui.rc:20
@@ -1951,8 +1951,7 @@ msgctxt ""
 "the user entered the wrong comparison forms when practicing comparison forms "
 "of adjectives (good, better, best)"
 msgid "Both comparison forms (comparative and superlative) are wrong."
-msgstr ""
-"İki karşılaştırma (karşılaştırma ve en üstünlük derecesi) şeklide yanlış."
+msgstr "Her iki karşılaştırma biçimi de (karşılaştırma ve en üstünlük) yanlış."
 
 #: src/practice/comparisonbackendmode.cpp:74
 #, kde-format
@@ -1973,7 +1972,7 @@ msgstr "En üstünlük derecesi yanlış."
 #: src/practice/comparisonmodewidget.cpp:65
 #, kde-format
 msgid "Enter the comparison forms."
-msgstr "Karşılaştırma biçimini girin."
+msgstr "Karşılaştırma biçimlerini girin."
 
 #: src/practice/configure/blockoptions.cpp:22
 msgid "Do not Care"
@@ -2186,7 +2185,7 @@ msgstr ""
 #: src/practice/configure/blockoptions.ui:228
 #, kde-format
 msgid "Vocabulary drops one grade after this much time:"
-msgstr "Söz dağarcığı bu kadar zaman sonra bir not düşecektir:"
+msgstr "Söz dağarcığı bu kadar süre sonra bir düzey düşer:"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_ComparisonIncludeAdjective)
 #: src/practice/configure/comparisonoptionswidget.ui:16
@@ -2204,7 +2203,7 @@ msgstr "Belirteçleri İçer"
 #, kde-format
 msgctxt "@title:window"
 msgid "Configure Practice"
-msgstr "Çalışmayı Yapılandır"
+msgstr "Alıştırmayı Yapılandır"
 
 #: src/practice/configure/configurepracticedialog.cpp:28
 #, kde-format
@@ -2218,7 +2217,7 @@ msgstr "Genel"
 #, kde-format
 msgctxt "Configure general settings for practicing vocabulary."
 msgid "General Practice Settings"
-msgstr "Genel Çalışma Ayarları"
+msgstr "Genel Alıştırma Ayarları"
 
 #: src/practice/configure/configurepracticedialog.cpp:35
 #, kde-format
@@ -2237,12 +2236,12 @@ msgstr "Engelleme Ayarları"
 msgctxt ""
 "@title:group ignore vocabulary based on some properties like word type"
 msgid "Thresholds"
-msgstr "Sınırlar"
+msgstr "Eşikler"
 
 #: src/practice/configure/configurepracticedialog.cpp:44
 #, kde-format
 msgid "Threshold Settings"
-msgstr "Sınır Ayarları"
+msgstr "Eşik Ayarları"
 
 #: src/practice/configure/configurepracticedialog.cpp:49
 #, kde-format
@@ -2250,13 +2249,13 @@ msgctxt ""
 "@title:group Configure specific settings for practicing vocabulary, short "
 "title in config dialog."
 msgid "Specific"
-msgstr "Belirli"
+msgstr "Özel"
 
 #: src/practice/configure/configurepracticedialog.cpp:51
 #, kde-format
 msgctxt "Configure specific settings for practicing vocabulary."
 msgid "Specific Practice Settings"
-msgstr "Belirli Çalışma Ayarları"
+msgstr "Özel Alıştırma Ayarları"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_3)
 #: src/practice/configure/generalpracticeoptions.ui:17
@@ -2379,7 +2378,7 @@ msgstr ""
 #: src/practice/configure/generalpracticeoptions.ui:168
 #, kde-format
 msgid "Accept any synonym"
-msgstr "Eşlamlı sözcükleri kabul et"
+msgstr "Tüm eş anlamlıları kabul et"
 
 #. i18n: ectx: property (title), widget (QGroupBox, groupBox_2)
 #: src/practice/configure/generalpracticeoptions.ui:191
@@ -2391,7 +2390,7 @@ msgstr "Oturumlar"
 #: src/practice/configure/generalpracticeoptions.ui:202
 #, kde-format
 msgid "Max session size:"
-msgstr "En fazla oturum sayısı:"
+msgstr "En büyük oturum boyutu:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_5)
 #: src/practice/configure/generalpracticeoptions.ui:251
@@ -2406,7 +2405,7 @@ msgid ""
 "When creating multiple choice practices, try to show answers of the same "
 "word type."
 msgstr ""
-"Çoktan seçmeli alıştırmalar hazırlarken aynı sözcük türünde cevaplar "
+"Çoktan seçmeli alıştırmalar hazırlarken aynı sözcük türünde yanıtlar "
 "göstermeye çalışın."
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_MultipleChoiceWordTypeConsistancy)
@@ -2445,13 +2444,13 @@ msgstr "En çok"
 #: src/practice/configure/thresholdoptions.ui:43
 #, kde-format
 msgid "Grade:"
-msgstr "Not:"
+msgstr "Düzey:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_4)
 #: src/practice/configure/thresholdoptions.ui:53
 #, kde-format
 msgid "Times practiced:"
-msgstr "Çalışma sayısı:"
+msgstr "Alıştırma sayısı:"
 
 #. i18n: ectx: property (text), widget (QLabel, label_6)
 #: src/practice/configure/thresholdoptions.ui:80
@@ -2480,19 +2479,19 @@ msgstr "Tüm eylem çekimlerini girin."
 #: src/practice/genderbackendmode.cpp:62
 #, kde-format
 msgid "Choose the right article for \"%1\""
-msgstr "“%1” için doğru ilgeci seç"
+msgstr "“%1” için doğru tanımlığı seçin"
 
 #: src/practice/genderbackendmode.cpp:82
 #, kde-format
 msgctxt "@label the gender of the word: masculine"
 msgid "%1 is masculine"
-msgstr "%1 erkek"
+msgstr "%1 eril"
 
 #: src/practice/genderbackendmode.cpp:87
 #, kde-format
 msgctxt "@label the gender of the word: feminine"
 msgid "%1 is feminine"
-msgstr "%1 dişi"
+msgstr "%1 dişil"
 
 #: src/practice/genderbackendmode.cpp:92
 #, kde-format
@@ -2633,7 +2632,7 @@ msgstr "Alıştırmayı durdur"
 #: src/practice/practicemainwindow.cpp:79
 #, kde-format
 msgid "Change answer to right/wrong"
-msgstr "Yanıtı doğru/yanış olarak değiştir"
+msgstr "Yanıtı doğru/yanlış olarak değiştir"
 
 #: src/practice/practicemainwindow.cpp:81
 #, kde-format
@@ -2648,7 +2647,7 @@ msgstr ""
 #, kde-format
 msgctxt "number of words, minutes, seconds"
 msgid "You practiced %1 in %2 and %3."
-msgstr "%2 dakika ve %3 saniyede %1 sözcük yaptınız."
+msgstr "%2 ve %3 içinde %1 çalıştınız."
 
 #: src/practice/practicesummarycomponent.cpp:58
 #, kde-format
@@ -2854,7 +2853,7 @@ msgstr ""
 #: src/practice/writtenbackendmode.cpp:88
 #, kde-format
 msgid "Your answer was an already entered synonym."
-msgstr "Yanıtınız eşanlamı olarak zaten girilmiş."
+msgstr "Yanıtınız, daha önce girilmiş bir eş anlamlı."
 
 #: src/practice/writtenbackendmode.cpp:91
 #, kde-format
@@ -2874,7 +2873,7 @@ msgstr "Yanıtınız eşanlamlı bir sözcük ve aksan yanlış."
 #: src/practice/writtenbackendmode.cpp:97
 #, kde-format
 msgid "Your answer was a synonym."
-msgstr "Yanıtınız bir eşlamlı sözcük."
+msgstr "Yanıtınız eş anlamlı bir sözcük."
 
 #: src/practice/writtenbackendmode.cpp:105
 #, kde-format
@@ -2920,7 +2919,7 @@ msgstr "Yanıtınız doğru; ancak büyük harf kullanımınız yanlış."
 #: src/practice/writtenbackendmode.cpp:122
 #, kde-format
 msgid "Your answer was right, but accents were wrong."
-msgstr "Yanıtınız doğru; ancak (aksan yanlış."
+msgstr "Yanıtınız doğru; ancak aksanlar yanlış."
 
 #: src/practice/writtenbackendmode.cpp:124
 #, kde-format
@@ -3052,7 +3051,7 @@ msgstr "Tarih"
 #: src/settings/documentproperties.ui:205
 #, kde-format
 msgid "Test Preparation"
-msgstr "Test Hazırlama"
+msgstr "Sınav Hazırlığı"
 
 #. i18n: ectx: property (text), widget (QLabel, label_license)
 #: src/settings/documentproperties.ui:213
@@ -3224,13 +3223,13 @@ msgstr "Çalışmanızın otomatik kaydedilmesine izin verin"
 #: src/settings/generaloptionsbase.ui:42 src/settings/generaloptionsbase.ui:63
 #, kde-format
 msgid "Your work will be automatically saved if you check this option"
-msgstr "Bu seçeneği seçerseniz çalışmanız otomatik olarak kaydedilcek"
+msgstr "Bu seçeneği seçerseniz çalışmanız otomatik olarak kaydedilecek"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutoSave)
 #: src/settings/generaloptionsbase.ui:45
 #, kde-format
 msgid "&Save vocabularies automatically on close and quit"
-msgstr "&Sözlükleri çıkışta otomatik olarak kaydedip çık"
+msgstr "Kapatırken ve çıkarken söz dağarcıklarını otomatik &kaydet"
 
 #. i18n: ectx: property (text), widget (QCheckBox, kcfg_AutoBackup)
 #: src/settings/generaloptionsbase.ui:66
@@ -3378,7 +3377,7 @@ msgstr ""
 #: src/settings/languagepropertiespage.cpp:401
 #, kde-format
 msgid "Deleting Tense Description"
-msgstr "Zaman Açıklamasını Siliniyor"
+msgstr "Zaman Açıklaması Siliniyor"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab)
 #: src/settings/languagepropertiespage.ui:21
@@ -3432,7 +3431,7 @@ msgstr "Yazı tipi (düzenleyici):"
 #: src/settings/languagepropertiespage.ui:141
 #, kde-format
 msgid "Articles"
-msgstr "İlgeçler"
+msgstr "Tanımlıklar"
 
 #. i18n: ectx: property (text), widget (QLabel, TextLabel3)
 #. i18n: ectx: property (text), widget (QLabel, TextLabel3_2)
@@ -3456,7 +3455,7 @@ msgstr "Belirsiz"
 #: src/settings/languagepropertiespage.ui:365
 #, kde-format
 msgid "&Male:"
-msgstr "&Erkek:"
+msgstr "&Eril:"
 
 #. i18n: ectx: property (text), widget (QLabel, female_label)
 #. i18n: ectx: property (text), widget (QLabel, female_label_2)
@@ -3464,7 +3463,7 @@ msgstr "&Erkek:"
 #: src/settings/languagepropertiespage.ui:352
 #, kde-format
 msgid "&Female:"
-msgstr "&Dişi:"
+msgstr "&Dişil:"
 
 #. i18n: ectx: property (text), widget (QLabel, natural_label)
 #. i18n: ectx: property (text), widget (QLabel, natural_label_2)
@@ -3502,13 +3501,13 @@ msgstr "3. kişi:"
 #: src/settings/languagepropertiespage.ui:589
 #, kde-format
 msgid "M&ale:"
-msgstr "&Erkek:"
+msgstr "&Eril:"
 
 #. i18n: ectx: property (text), widget (QLabel, female_c_label)
 #: src/settings/languagepropertiespage.ui:625
 #, kde-format
 msgid "F&emale:"
-msgstr "&Dişi:"
+msgstr "&Dişil:"
 
 #. i18n: ectx: property (text), widget (QLabel, natural_c_label)
 #: src/settings/languagepropertiespage.ui:661
@@ -3520,19 +3519,19 @@ msgstr "Nö&tr:"
 #: src/settings/languagepropertiespage.ui:697
 #, kde-format
 msgid "Dual conjugations"
-msgstr "İkili çekim"
+msgstr "İkil çekimler"
 
 #. i18n: ectx: property (text), widget (QCheckBox, neutralCheckBox)
 #: src/settings/languagepropertiespage.ui:704
 #, kde-format
 msgid "A neutral conjugation form exists"
-msgstr "Nötral bir çekim biçimi var"
+msgstr "Nötr bir çekim biçimi var"
 
 #. i18n: ectx: property (text), widget (QCheckBox, maleFemaleDifferCheckBox)
 #: src/settings/languagepropertiespage.ui:717
 #, kde-format
 msgid "Male/female have different conjugations"
-msgstr "Erkek/dişi hallerinin çekimleri farklı"
+msgstr "Eril/dişil çekimleri farklı"
 
 #. i18n: ectx: attribute (title), widget (QWidget, tab_4)
 #: src/settings/languagepropertiespage.ui:725
@@ -3636,7 +3635,8 @@ msgstr "Doğru ise uygulama her çalıştığında en son açılan dosya yüklen
 #: src/settings/parley.kcfg:35
 #, kde-format
 msgid "If true, vocabularies are automatically saved on close and exit"
-msgstr "Eğer doğru ise sözcükler otomatik olarak kaydedilip çıkılacak"
+msgstr ""
+"Doğru ise söz dağarcıkları kapatırken ve çıkarken otomatik olarak kaydedilir"
 
 #. i18n: ectx: label, entry (AutoBackup), group (General)
 #: src/settings/parley.kcfg:42
@@ -3802,7 +3802,7 @@ msgstr ""
 #: src/settings/parley.kcfg:150
 #, kde-format
 msgid "Enable Skip (I Know It) button in written practice."
-msgstr "Yazma çalışmasında Atlama (Biliyorum) düğmesini etkinleştir."
+msgstr "Yazılı alıştırmada Atlama (Biliyorum) düğmesini etkinleştir."
 
 #. i18n: ectx: label, entry (CountSynonymsAsCorrect), group (PracticeOptions)
 #: src/settings/parley.kcfg:154
@@ -3854,7 +3854,7 @@ msgstr ""
 #: src/settings/parley.kcfg:180
 #, kde-format
 msgid "Limit the number of words in the initial phase."
-msgstr "Başlangıç aşamasındaki sözcük sayısını sınırlayın."
+msgstr "Başlangıç aşamasındaki sözcük sayısını sınırla."
 
 #. i18n: ectx: label, entry (SessionMaxWordsInitialPhase), group (PracticeOptions)
 #: src/settings/parley.kcfg:184
@@ -3883,7 +3883,7 @@ msgid ""
 "How many answers are provided for a multiple choice question, including the "
 "correct answer."
 msgstr ""
-"Doğru yanıt dahil, çoktan seçmeli bir soruda kaç yanıt verileceğini ayarlar."
+"Doğru yanıt dâhil, çoktan seçmeli bir soruda kaç yanıt verileceğini ayarlar."
 
 #. i18n: ectx: label, entry (ShowSearch), group (Appearance)
 #: src/settings/parley.kcfg:201
@@ -3971,7 +3971,7 @@ msgstr "Geçersiz birimleri göstermek için kullanılan renk"
 msgid ""
 "The entry must have been asked at least this often to be included in the "
 "practice."
-msgstr "Girdi, alıştırmada yer alması için en az bu kadar sık sorulmalıdır."
+msgstr "Girdi, alıştırmada yer alması için en az bu kadar sorulmuş olmalıdır."
 
 #. i18n: ectx: label, entry (PracticeMaximumTimesAsked), group (Thresholds)
 #: src/settings/parley.kcfg:271
@@ -3979,7 +3979,7 @@ msgstr "Girdi, alıştırmada yer alması için en az bu kadar sık sorulmalıd�
 msgid ""
 "The entry must have been asked at most this often to be included in the "
 "practice."
-msgstr "Girdi, alıştırmada yer alması için en az bu kadar sorulmalıdır."
+msgstr "Girdi, alıştırmada yer alması için en çok bu kadar sorulmuş olmalıdır."
 
 #. i18n: ectx: label, entry (PracticeMinimumWrongCount), group (Thresholds)
 #: src/settings/parley.kcfg:276
@@ -3988,7 +3988,8 @@ msgid ""
 "The entry must have been answered incorrectly at least this often to be "
 "included in the practice."
 msgstr ""
-"Girdi, alıştırmada yer alması için en az bu kadar yanlış yanıtlanmalıdır."
+"Girdi, alıştırmada yer alması için en az bu kadar yanlış yanıtlanmış "
+"olmalıdır."
 
 #. i18n: ectx: label, entry (PracticeMaximumWrongCount), group (Thresholds)
 #: src/settings/parley.kcfg:280
@@ -3997,7 +3998,8 @@ msgid ""
 "The entry must have been answered incorrectly at most this often to be "
 "included in the practice."
 msgstr ""
-"Girdi, alıştırmada yer alması için en az bu kadar yanlış yanıtlanmalıdır."
+"Girdi, alıştırmada yer alması için en çok bu kadar yanlış yanıtlanmış "
+"olmalıdır."
 
 #. i18n: ectx: label, entry (PracticeMinimumGrade), group (Thresholds)
 #: src/settings/parley.kcfg:285
@@ -4006,7 +4008,8 @@ msgid ""
 "The entry must have at least this confidence level to be included in the "
 "practice (0..7)."
 msgstr ""
-"Girdinin alıştırmada yer alması için en az (0..7) arasında bir not almalıdır."
+"Girdinin alıştırmada yer alması için en az bu güven düzeyinde (0..7) olması "
+"gerekir."
 
 #. i18n: ectx: label, entry (PracticeMaximumGrade), group (Thresholds)
 #: src/settings/parley.kcfg:289
@@ -4015,8 +4018,8 @@ msgid ""
 "The entry must have at most this confidence level to be included in the "
 "practice (0..7)."
 msgstr ""
-"Girdinin alıştırmada yer alması için en fazla (0..7) arasında bir not "
-"almalıdır."
+"Girdinin alıştırmada yer alması için en çok bu güven düzeyinde (0‥7) olması "
+"gerekir."
 
 #. i18n: ectx: label, entry (WordTypesInPracticeEnabled), group (Thresholds)
 #: src/settings/parley.kcfg:293
@@ -4060,7 +4063,7 @@ msgstr "Yanıtlandıktan sonra çözümü göster."
 #: src/settings/parley.kcfg:322
 #, kde-format
 msgid "The time the solution is shown (seconds). 0 is unlimited."
-msgstr "Çözümün gösterildiği zaman (saniye olarak). 0 sonsuz demektir."
+msgstr "Çözümün gösterileceği süre (saniye). 0, sınırsız demektir."
 
 #. i18n: ectx: label, entry (PracticeMode), group (PracticeManager)
 #: src/settings/parley.kcfg:337
@@ -4072,38 +4075,38 @@ msgstr "Seçilen alıştırma yöntemi."
 #: src/settings/parley.kcfg:348
 #, kde-format
 msgid "The practice mode that is currently selected."
-msgstr "Şimdi seçilen test kipi."
+msgstr "Şu anda seçili alıştırma kipi."
 
 #. i18n: ectx: label, entry (BlockItem$(Grade)), group (PracticeManager)
 #: src/settings/parley.kcfg:354
 #, kde-format
 msgid "Amount of time different confidence levels should be blocked"
-msgstr "Farklı güven düzeylerinin engelleneceği zaman miktarı"
+msgstr "Farklı güven düzeylerinin engelleneceği süre"
 
 #. i18n: ectx: label, entry (ExpireItem$(Grade)), group (PracticeManager)
 #: src/settings/parley.kcfg:365
 #, kde-format
 msgid "Amount of time after which different confidence levels should expire"
-msgstr "Farklı güven düzeylerinin kaybolacağı zaman miktarı"
+msgstr "Farklı güven düzeylerinin geçerliliğini yitireceği süre"
 
 #. i18n: ectx: label, entry (RememberPracticeDirection), group (PracticeManager)
 #: src/settings/parley.kcfg:375
 #, kde-format
 msgid "If true, the practice direction for each practice mode is stored."
-msgstr "Seçili ise her alıştırma kipi için alıştırma talimatı saklanır."
+msgstr "Seçili ise her alıştırma kipi için alıştırma yönü saklanır."
 
 #. i18n: ectx: whatsthis, entry (RememberPracticeDirection), group (PracticeManager)
 #: src/settings/parley.kcfg:376
 #, kde-format
 msgid "Should the practice direction for each practice mode be stored?"
-msgstr "Her alıştırma kipi için alıştırma talimatı saklanmalı mı?"
+msgstr "Her alıştırma kipi için alıştırma yönü saklanmalı mı?"
 
 #. i18n: ectx: label, entry (PracticeDirectionsByPracticeMode), group (PracticeManager)
 #. i18n: ectx: whatsthis, entry (PracticeDirectionsByPracticeMode), group (PracticeManager)
 #: src/settings/parley.kcfg:380 src/settings/parley.kcfg:381
 #, kde-format
 msgid "Stored values of practice direction for each practice mode."
-msgstr "Her alıştırma kipi için alıştırma talimatının depolanmış verileri."
+msgstr "Her alıştırma kipi için alıştırma yönünün depolanmış verileri."
 
 #. i18n: ectx: label, entry (ProvidersUrl), group (KNewStuff)
 #: src/settings/parley.kcfg:387
@@ -4231,8 +4234,8 @@ msgid ""
 "Specify which font to use for displaying pronunciations using phonetic "
 "symbols."
 msgstr ""
-"Fonetik simgeler kullanılarak sesletimlerin gösterileceği yazı tipini "
-"belirleyin."
+"Sesletimleri fonetik simgelerle göstermek için kullanılacak yazı tipini "
+"belirtin."
 
 #. i18n: ectx: property (text), widget (QLabel, IPAFontLabel)
 #: src/settings/viewoptionsbase.ui:48
@@ -4244,7 +4247,7 @@ msgstr "&Sesletim simgeleri yazı tipi:"
 #: src/settings/viewoptionsbase.ui:77
 #, kde-format
 msgid "Base color for displaying grades:"
-msgstr "Farklı düzeyleri gösteren taban rengi:"
+msgstr "Düzeyleri gösteren taban rengi:"
 
 #. i18n: ectx: property (toolTip), widget (KColorButton, kcfg_GradeColor)
 #: src/settings/viewoptionsbase.ui:96
@@ -4302,7 +4305,7 @@ msgstr "Seçenek+1"
 #: src/settings/viewoptionsbase.ui:165
 #, kde-format
 msgid "Color used to display the grades:"
-msgstr "Aşamaları göstermesi için kullanılacak renk:"
+msgstr "Düzeyleri göstermek için kullanılan renk:"
 
 #. i18n: ectx: property (whatsThis), widget (KColorButton, kcfg_InvalidUnitColor)
 #: src/settings/viewoptionsbase.ui:187
@@ -4415,7 +4418,7 @@ msgstr "Karışık &Harfler"
 #: src/statistics/statisticsmainwindow.ui:98
 #, kde-format
 msgid "M&ultiple Choice"
-msgstr "Ç&oklu Seçim"
+msgstr "Ç&oktan Seçmeli"
 
 #. i18n: ectx: property (text), widget (QRadioButton, written)
 #: src/statistics/statisticsmainwindow.ui:105
